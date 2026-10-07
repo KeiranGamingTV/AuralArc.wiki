@@ -1,19 +1,13 @@
-# 🚀 Project Name Wiki
+# 🚀 AuralArc Wiki
 
-Welcome to the official documentation for **[Project Name]**. This wiki contains everything you need to know about our system architecture, development processes, and how to get started.
+Welcome to the official documentation for **AuralArc**. This wiki contains everything you need to know about our app and how to use it.
 
 ---
 
-## 🏁 Quick Start
-If you are new to the project, please follow these steps to get up and running:
-1. Review the [[02-Onboarding]] guide.
-2. Read through our [[03-Development-Process]].
-3. Set up your local environment by running `make install`.
+## 🏁 Troubleshooting
+If you are having trouble using the app:
+1. Please refer to our troubleshooting guide in [[01-Troubleshooting]].
 
 ## 📦 Core Architecture
-This project is built using **[Tech Stack, e.g., React, Go, PostgreSQL]**. 
-* Detailed design docs can be found under [[04-Architecture]].
-* Review our engineering guidelines in [[05-Design-Docs]].
-
-## 👥 Meet the Team
-Got questions? Reach out to the maintainers listed on the [[01-Team-Structure]] page or join our `#project-channel` on Slack.
+This project is built using **[Kotlin, Jetpack Compose, and AndroidX Media3]**. 
+* Detailed design docs can be found under [[02-Architecture]].
