@@ -1,0 +1,1 @@
+# AuralArc's architecture can be found [here.](https://github.com/KeiranGamingTV/AuralArc#tech-stack)
